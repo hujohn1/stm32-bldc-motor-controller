@@ -16606,6 +16606,14 @@
 		(uuid "e4689360-7321-4a2b-ba9e-1a4e17122796")
 	)
 	(no_connect
+		(at 229.87 34.29)
+		(uuid "0b2e8e26-3ee1-4bcf-8b94-408c7399245c")
+	)
+	(no_connect
+		(at 194.31 34.29)
+		(uuid "0db7744a-a7ee-4c88-99ef-faf98d3c4d61")
+	)
+	(no_connect
 		(at 64.77 39.37)
 		(uuid "0df8d961-7d84-4951-af0b-b4e0f17b00b9")
 	)
@@ -16614,12 +16622,44 @@
 		(uuid "0e91382f-0d29-46f6-a8e1-975c12f6018c")
 	)
 	(no_connect
+		(at 184.15 34.29)
+		(uuid "112ec4ec-3502-4fcc-a42b-5a7dc13d8670")
+	)
+	(no_connect
+		(at 189.23 34.29)
+		(uuid "158a0143-1915-4693-bbc7-78ad16a4ab6d")
+	)
+	(no_connect
 		(at 57.15 53.34)
 		(uuid "25b1cf33-be7a-49e2-b6c5-af27052413d0")
 	)
 	(no_connect
+		(at 224.79 135.89)
+		(uuid "275d2e5d-14a9-48b0-b562-3cf25347572f")
+	)
+	(no_connect
+		(at 222.25 135.89)
+		(uuid "2acc871d-3ce2-41d8-927b-e0bec364a125")
+	)
+	(no_connect
+		(at 257.81 113.03)
+		(uuid "2ae2e5f7-1777-4911-9ed6-e370b6ed5fd9")
+	)
+	(no_connect
+		(at 191.77 135.89)
+		(uuid "320a9ba1-2752-4fdc-8ef5-a9e125a7ea12")
+	)
+	(no_connect
+		(at 199.39 34.29)
+		(uuid "338c7ca4-6f0a-4851-9be2-63081d96ee7d")
+	)
+	(no_connect
 		(at 307.34 143.51)
 		(uuid "33cc136a-59ef-4084-9bf6-b19d296bf20b")
+	)
+	(no_connect
+		(at 207.01 34.29)
+		(uuid "389a81fd-beaa-4315-8f5b-7747de1e51d9")
 	)
 	(no_connect
 		(at 156.21 57.15)
@@ -16638,6 +16678,10 @@
 		(uuid "45a3da1b-79c4-46ae-931a-8fd437f72949")
 	)
 	(no_connect
+		(at 186.69 34.29)
+		(uuid "4c5b36c3-f93d-4afb-bab9-c0305ff2e4a0")
+	)
+	(no_connect
 		(at 234.95 34.29)
 		(uuid "5cfbec3a-c832-4f2b-bc19-de4b656cdf30")
 	)
@@ -16646,12 +16690,56 @@
 		(uuid "5dd10201-efba-430e-a47c-c8a557e175e7")
 	)
 	(no_connect
+		(at 156.21 92.71)
+		(uuid "63165552-0001-4ccd-9851-bc0ceee47081")
+	)
+	(no_connect
+		(at 196.85 34.29)
+		(uuid "631a456e-9551-4db8-9ca1-c9aac7af0735")
+	)
+	(no_connect
+		(at 257.81 74.93)
+		(uuid "63f30465-a6cd-4b9a-9eb3-fcf81f30e9f1")
+	)
+	(no_connect
+		(at 257.81 72.39)
+		(uuid "6b017e06-252b-4328-a876-ec76f797f86a")
+	)
+	(no_connect
+		(at 257.81 69.85)
+		(uuid "6ddbc698-b836-4925-808e-a7e5c9fa8ed4")
+	)
+	(no_connect
+		(at 156.21 97.79)
+		(uuid "71d70e26-0fb9-495d-9bd7-cbb530b07201")
+	)
+	(no_connect
+		(at 227.33 135.89)
+		(uuid "72335168-8b7f-4c20-a9f0-8fe0a8bd2f71")
+	)
+	(no_connect
+		(at 181.61 34.29)
+		(uuid "76a624fa-7bc3-45e4-a809-00474b9199c9")
+	)
+	(no_connect
+		(at 257.81 115.57)
+		(uuid "7e016e80-6fe9-4cc6-b8cf-b5398e3266fb")
+	)
+	(no_connect
 		(at 156.21 54.61)
 		(uuid "88d8f82c-28bc-4092-a553-12a4f6a82c93")
 	)
 	(no_connect
+		(at 232.41 34.29)
+		(uuid "89ed9394-c672-4128-9263-402297bd9d8f")
+	)
+	(no_connect
 		(at 346.71 138.43)
 		(uuid "8e7da9b7-cdbb-42e7-94a6-366325f61534")
+	)
+	(no_connect
+		(at 156.21 95.25)
+		(uuid "93f799fb-3a35-4692-a1d1-76905882ea57")
 	)
 	(no_connect
 		(at 156.21 64.77)
@@ -16662,8 +16750,28 @@
 		(uuid "a376f5b7-56ed-436b-b651-6f6311d447a4")
 	)
 	(no_connect
+		(at 257.81 110.49)
+		(uuid "a43dae9f-94f0-4e46-b5bb-bfd9be363b83")
+	)
+	(no_connect
+		(at 257.81 80.01)
+		(uuid "b76be3bd-98ca-4de8-bd52-d8eb57eff661")
+	)
+	(no_connect
+		(at 257.81 77.47)
+		(uuid "b944204f-7101-48f3-87c6-1e4b8c8399ac")
+	)
+	(no_connect
+		(at 257.81 82.55)
+		(uuid "be7c0b40-d20d-4cc1-91e2-a96b82defba8")
+	)
+	(no_connect
 		(at 201.93 34.29)
 		(uuid "c18c6ee9-e71e-41a3-9997-5aea8fd4ebeb")
+	)
+	(no_connect
+		(at 217.17 34.29)
+		(uuid "c1e0c119-92ca-457e-87d3-c5a18a4cf93f")
 	)
 	(no_connect
 		(at 257.81 107.95)
@@ -16682,6 +16790,10 @@
 		(uuid "cecc560a-6e35-492c-b89d-d8e5211a894e")
 	)
 	(no_connect
+		(at 222.25 34.29)
+		(uuid "d31dfaec-3e65-435a-8260-303605274ec7")
+	)
+	(no_connect
 		(at 294.64 143.51)
 		(uuid "d6f55697-b0fb-4cd1-9d8e-6fa1b2591c63")
 	)
@@ -16690,8 +16802,36 @@
 		(uuid "d93bac9b-9ed1-42e0-926d-960b86c0d874")
 	)
 	(no_connect
+		(at 257.81 90.17)
+		(uuid "da0c80e2-e634-4cc6-87eb-a45259583cca")
+	)
+	(no_connect
+		(at 229.87 135.89)
+		(uuid "da617aee-630a-45ce-a802-6fccf90b567a")
+	)
+	(no_connect
+		(at 196.85 135.89)
+		(uuid "dc940d92-9671-4c45-8f92-9da190f7cf2f")
+	)
+	(no_connect
+		(at 227.33 34.29)
+		(uuid "dd858956-14d1-4a9e-b0d6-16dca5f3180e")
+	)
+	(no_connect
 		(at 78.74 180.34)
 		(uuid "dfe9e0e8-439d-403a-9015-d8fec96012c2")
+	)
+	(no_connect
+		(at 257.81 97.79)
+		(uuid "e114ba6d-1287-46ee-bd19-d17839dbf78f")
+	)
+	(no_connect
+		(at 224.79 34.29)
+		(uuid "e223d3f4-60e1-4b43-9c08-6cf9a38c9005")
+	)
+	(no_connect
+		(at 194.31 135.89)
+		(uuid "e555904f-8718-42b7-acbf-5d30a6269a8c")
 	)
 	(no_connect
 		(at 156.21 62.23)
@@ -16702,156 +16842,16 @@
 		(uuid "f0ad1feb-0372-4143-bb40-aa98cbf83781")
 	)
 	(no_connect
-		(at 156.21 92.71)
-		(uuid "63165552-0001-4ccd-9851-bc0ceee47081")
-	)
-	(no_connect
-		(at 186.69 34.29)
-		(uuid "4c5b36c3-f93d-4afb-bab9-c0305ff2e4a0")
-	)
-	(no_connect
-		(at 257.81 72.39)
-		(uuid "6b017e06-252b-4328-a876-ec76f797f86a")
-	)
-	(no_connect
-		(at 257.81 97.79)
-		(uuid "e114ba6d-1287-46ee-bd19-d17839dbf78f")
-	)
-	(no_connect
-		(at 257.81 113.03)
-		(uuid "2ae2e5f7-1777-4911-9ed6-e370b6ed5fd9")
-	)
-	(no_connect
-		(at 257.81 115.57)
-		(uuid "7e016e80-6fe9-4cc6-b8cf-b5398e3266fb")
-	)
-	(no_connect
-		(at 227.33 135.89)
-		(uuid "72335168-8b7f-4c20-a9f0-8fe0a8bd2f71")
-	)
-	(no_connect
-		(at 257.81 90.17)
-		(uuid "da0c80e2-e634-4cc6-87eb-a45259583cca")
-	)
-	(no_connect
-		(at 217.17 34.29)
-		(uuid "c1e0c119-92ca-457e-87d3-c5a18a4cf93f")
-	)
-	(no_connect
-		(at 257.81 110.49)
-		(uuid "a43dae9f-94f0-4e46-b5bb-bfd9be363b83")
-	)
-	(no_connect
-		(at 257.81 77.47)
-		(uuid "b944204f-7101-48f3-87c6-1e4b8c8399ac")
-	)
-	(no_connect
-		(at 189.23 34.29)
-		(uuid "158a0143-1915-4693-bbc7-78ad16a4ab6d")
-	)
-	(no_connect
-		(at 199.39 34.29)
-		(uuid "338c7ca4-6f0a-4851-9be2-63081d96ee7d")
-	)
-	(no_connect
-		(at 257.81 69.85)
-		(uuid "6ddbc698-b836-4925-808e-a7e5c9fa8ed4")
-	)
-	(no_connect
-		(at 257.81 74.93)
-		(uuid "63f30465-a6cd-4b9a-9eb3-fcf81f30e9f1")
-	)
-	(no_connect
-		(at 194.31 34.29)
-		(uuid "0db7744a-a7ee-4c88-99ef-faf98d3c4d61")
-	)
-	(no_connect
-		(at 257.81 80.01)
-		(uuid "b76be3bd-98ca-4de8-bd52-d8eb57eff661")
-	)
-	(no_connect
-		(at 194.31 135.89)
-		(uuid "e555904f-8718-42b7-acbf-5d30a6269a8c")
-	)
-	(no_connect
-		(at 224.79 34.29)
-		(uuid "e223d3f4-60e1-4b43-9c08-6cf9a38c9005")
-	)
-	(no_connect
-		(at 196.85 135.89)
-		(uuid "dc940d92-9671-4c45-8f92-9da190f7cf2f")
-	)
-	(no_connect
-		(at 229.87 135.89)
-		(uuid "da617aee-630a-45ce-a802-6fccf90b567a")
-	)
-	(no_connect
 		(at 219.71 34.29)
 		(uuid "f6775afa-d0e7-48e1-959e-db36dbd06ee1")
-	)
-	(no_connect
-		(at 196.85 34.29)
-		(uuid "631a456e-9551-4db8-9ca1-c9aac7af0735")
-	)
-	(no_connect
-		(at 222.25 135.89)
-		(uuid "2acc871d-3ce2-41d8-927b-e0bec364a125")
-	)
-	(no_connect
-		(at 191.77 135.89)
-		(uuid "320a9ba1-2752-4fdc-8ef5-a9e125a7ea12")
-	)
-	(no_connect
-		(at 224.79 135.89)
-		(uuid "275d2e5d-14a9-48b0-b562-3cf25347572f")
-	)
-	(no_connect
-		(at 184.15 34.29)
-		(uuid "112ec4ec-3502-4fcc-a42b-5a7dc13d8670")
-	)
-	(no_connect
-		(at 222.25 34.29)
-		(uuid "d31dfaec-3e65-435a-8260-303605274ec7")
-	)
-	(no_connect
-		(at 181.61 34.29)
-		(uuid "76a624fa-7bc3-45e4-a809-00474b9199c9")
-	)
-	(no_connect
-		(at 156.21 97.79)
-		(uuid "71d70e26-0fb9-495d-9bd7-cbb530b07201")
-	)
-	(no_connect
-		(at 156.21 95.25)
-		(uuid "93f799fb-3a35-4692-a1d1-76905882ea57")
-	)
-	(no_connect
-		(at 232.41 34.29)
-		(uuid "89ed9394-c672-4128-9263-402297bd9d8f")
-	)
-	(no_connect
-		(at 229.87 34.29)
-		(uuid "0b2e8e26-3ee1-4bcf-8b94-408c7399245c")
 	)
 	(no_connect
 		(at 257.81 87.63)
 		(uuid "f7abb7c3-50ef-430c-91ad-fb4f75932d70")
 	)
 	(no_connect
-		(at 207.01 34.29)
-		(uuid "389a81fd-beaa-4315-8f5b-7747de1e51d9")
-	)
-	(no_connect
 		(at 156.21 90.17)
 		(uuid "fe1b59e0-0022-4027-819f-24ed776e4554")
-	)
-	(no_connect
-		(at 257.81 82.55)
-		(uuid "be7c0b40-d20d-4cc1-91e2-a96b82defba8")
-	)
-	(no_connect
-		(at 227.33 34.29)
-		(uuid "dd858956-14d1-4a9e-b0d6-16dca5f3180e")
 	)
 	(wire
 		(pts
@@ -17295,6 +17295,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 142.24) (xy 269.24 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fa0de76-3f2b-4312-bda1-e995d3d6a6a6")
+	)
+	(wire
+		(pts
 			(xy 154.94 187.96) (xy 166.37 187.96)
 		)
 		(stroke
@@ -17492,6 +17502,16 @@
 			(type default)
 		)
 		(uuid "3f93eecd-98df-4e3b-bad4-075837fd29d4")
+	)
+	(wire
+		(pts
+			(xy 265.43 138.43) (xy 265.43 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f9cecff-c0d6-46a8-b9ea-560ca4ae374d")
 	)
 	(wire
 		(pts
@@ -17832,6 +17852,16 @@
 			(type default)
 		)
 		(uuid "6a8f4a87-7676-456c-bd7a-9b2c2fd8448d")
+	)
+	(wire
+		(pts
+			(xy 266.7 148.59) (xy 266.7 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b316810-95f4-48b6-811b-4440ba7d5e3d")
 	)
 	(wire
 		(pts
@@ -18405,6 +18435,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 124.46) (xy 269.24 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4714549-b86b-4ebb-98c5-da7d53733f11")
+	)
+	(wire
+		(pts
 			(xy 379.73 38.1) (xy 382.27 38.1)
 		)
 		(stroke
@@ -18715,6 +18755,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 129.54) (xy 265.43 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d79199f8-80e1-4f5a-b14b-c6da1a624a78")
+	)
+	(wire
+		(pts
 			(xy 149.86 67.31) (xy 156.21 67.31)
 		)
 		(stroke
@@ -18812,6 +18862,16 @@
 			(type default)
 		)
 		(uuid "e8085974-bf2c-416e-83e4-a4529237e1b4")
+	)
+	(wire
+		(pts
+			(xy 265.43 133.35) (xy 269.24 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e90315bf-0edc-46ee-9133-5c878df08f62")
 	)
 	(wire
 		(pts
@@ -18942,6 +19002,16 @@
 			(type default)
 		)
 		(uuid "f56d4e67-4636-4e9d-a92c-755ca5832183")
+	)
+	(wire
+		(pts
+			(xy 265.43 121.92) (xy 265.43 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f954c8b5-0700-4379-8bc5-298907d7e42e")
 	)
 	(wire
 		(pts
@@ -19833,7 +19903,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0409ec7a-e0b2-449d-922c-3a3cbec0c328")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR073"
 			(at 22.86 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -19894,7 +19964,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR024")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -19912,7 +19982,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05bfc775-eb51-4c8b-90bb-42b022eaa160")
-		(property "Reference" "R17"
+		(property "Reference" "R5"
 			(at 341.63 91.4399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20009,7 +20079,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "R17")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -20026,7 +20096,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "092290d9-da2d-4c99-9f6f-4ae1a39defe6")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR025"
 			(at 330.2 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -20087,7 +20157,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR086")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -20105,7 +20175,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09fd9c18-4380-4d8a-9ca0-f98eb39b8a37")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR060"
 			(at 35.56 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -20166,7 +20236,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR014")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -20184,7 +20254,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0a88e234-2198-4592-8b11-19def503016e")
-		(property "Reference" "C16"
+		(property "Reference" "C20"
 			(at 218.44 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20281,7 +20351,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C16")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -20299,7 +20369,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0d4dbf41-0b45-4ac3-88da-20e9529a2b96")
-		(property "Reference" "C8"
+		(property "Reference" "C24"
 			(at 309.88 184.15 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20396,7 +20466,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C8")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -20414,7 +20484,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0dfee23a-59e0-4286-8685-1a3b73f6c48d")
-		(property "Reference" "R4"
+		(property "Reference" "R9"
 			(at 59.69 128.2699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20511,7 +20581,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "R4")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -20529,7 +20599,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e2b7f68-3a41-4663-b285-c8240d500a09")
-		(property "Reference" "C7"
+		(property "Reference" "C1"
 			(at 312.42 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20626,7 +20696,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C7")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -20644,7 +20714,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "11f085fb-5dd2-4e30-9cc7-f055113e9490")
-		(property "Reference" "C33"
+		(property "Reference" "C9"
 			(at 341.63 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20741,7 +20811,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C33")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -20759,7 +20829,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "12a0604a-208d-4a34-acea-d0764643f40f")
-		(property "Reference" "R14"
+		(property "Reference" "R4"
 			(at 325.12 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20856,7 +20926,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "R14")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -20874,7 +20944,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1698d95f-74f3-4fd4-ba17-c9d8e27ccc8a")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR053"
 			(at 234.95 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -20935,7 +21005,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR055")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -20953,7 +21023,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "18acb363-77a9-4ffa-9aba-aeedce58a617")
-		(property "Reference" "C1"
+		(property "Reference" "C2"
 			(at 35.56 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21050,7 +21120,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C1")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -21068,7 +21138,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1a878d60-cc25-4a44-b749-3dfdb9c7578e")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR058"
 			(at 176.53 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -21128,7 +21198,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR041")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -21146,7 +21216,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ae39d4e-b823-482b-83bb-75e5f4bf08f3")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR075"
 			(at 342.9 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -21207,7 +21277,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR053")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -21225,7 +21295,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1b46bcf0-3cc5-44f5-a519-741da10c837c")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR062"
 			(at 118.11 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -21285,7 +21355,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR049")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -21303,7 +21373,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1e02becd-85be-47d8-a0f0-43c6ae692687")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR070"
 			(at 215.9 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -21364,7 +21434,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR060")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -21382,7 +21452,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21b8ad51-9800-4ef5-ae84-00722026785a")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR016"
 			(at 49.53 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -21443,7 +21513,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR012")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -21460,7 +21530,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "259f7035-de1d-487a-933d-378cad0076c7")
-		(property "Reference" "#PWR0109"
+		(property "Reference" "#PWR040"
 			(at 377.19 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -21521,7 +21591,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR0109")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -21539,7 +21609,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "25bca971-3976-46bf-b247-fd0045384afe")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR018"
 			(at 262.89 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -21599,7 +21669,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR069")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -21695,7 +21765,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "283f6590-1d3e-4248-a493-ac7b5dbc2f6f")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR036"
 			(at 111.76 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -21756,7 +21826,86 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR016")
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 269.24 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "293276e5-69de-446a-af5c-d6f82e7caef1")
+		(property "Reference" "TP1"
+			(at 271.78 119.8879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP_12V"
+			(at 271.78 122.4279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 274.32 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 269.24 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fdcb3f79-355b-4565-a7ee-c5b372f795cd")
+		)
+		(instances
+			(project "36V_Inverter_RevA_2026-12-28"
+				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -21774,7 +21923,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2d9e2391-a181-4a12-b96a-28707dc0ac0c")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR065"
 			(at 137.16 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -21834,7 +21983,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR052")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -21851,7 +22000,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30cac299-099f-46f5-ba74-801317bca4e3")
-		(property "Reference" "#PWR097"
+		(property "Reference" "#PWR044"
 			(at 353.06 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -21912,7 +22061,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR097")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -21930,7 +22079,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "30ff721c-fb13-4acd-af07-77cee71d2f77")
-		(property "Reference" "R5"
+		(property "Reference" "R13"
 			(at 26.67 220.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22027,7 +22176,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "R5")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -22164,7 +22313,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "32e52e12-2611-4882-891a-0becf5ab758d")
-		(property "Reference" "R10"
+		(property "Reference" "R11"
 			(at 345.44 171.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22261,7 +22410,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "R10")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -22279,7 +22428,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "36a03421-578e-43a3-a2c6-904b8133a89a")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR03"
 			(at 288.29 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -22339,7 +22488,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR025")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -22357,7 +22506,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a053843-5a85-4726-8a69-56638d95aa9d")
-		(property "Reference" "R1"
+		(property "Reference" "R6"
 			(at 34.29 92.7099 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22454,7 +22603,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "R1")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -22471,7 +22620,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3babbde0-cbf9-41f9-80eb-9f38004a80ea")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR043"
 			(at 339.09 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -22532,7 +22681,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR093")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -22549,7 +22698,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d300d1b-b049-4df3-944c-7990c8e5dc5c")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR042"
 			(at 322.58 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -22610,7 +22759,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR083")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -22743,7 +22892,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41797c49-e189-4265-b2fb-08268d4bc8e0")
-		(property "Reference" "U6"
+		(property "Reference" "U8"
 			(at 300.99 125.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22862,7 +23011,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "U6")
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -22880,7 +23029,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "43c88e87-0edb-4e6b-b357-d256f32afbfa")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR066"
 			(at 209.55 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -22940,7 +23089,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR056")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -22958,7 +23107,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4589d988-9706-482b-a41f-57a0eb9e383b")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR01"
 			(at 180.34 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -23019,7 +23168,86 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR042")
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 269.24 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "465ba0cc-7e86-4075-b64e-95659695d13f")
+		(property "Reference" "TP2"
+			(at 271.78 128.7779 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP_3V3"
+			(at 271.78 131.3179 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 274.32 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 269.24 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "926abf32-c04f-41fa-8b65-3417b300a1ce")
+		)
+		(instances
+			(project "36V_Inverter_RevA_2026-12-28"
+				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -23037,7 +23265,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "473a7016-6ce3-445f-883c-cc261e2ec7e1")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR069"
 			(at 154.94 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -23098,7 +23326,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR058")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -23116,7 +23344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47e334c9-c92d-4241-9abf-4eefe6b971b2")
-		(property "Reference" "C15"
+		(property "Reference" "C16"
 			(at 157.48 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23213,7 +23441,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C15")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -23346,7 +23574,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b62ef32-8482-4cb1-9d50-737e35da8197")
-		(property "Reference" "C12"
+		(property "Reference" "C19"
 			(at 205.74 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23443,7 +23671,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C12")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -23460,7 +23688,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "50266d60-7c56-4831-b23e-04b2967da47f")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR019"
 			(at 262.89 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -23521,7 +23749,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR070")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -23539,7 +23767,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5361e116-a361-4593-abd7-c7b114825eb7")
-		(property "Reference" "C4"
+		(property "Reference" "C6"
 			(at 66.04 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23636,7 +23864,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C4")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -23654,7 +23882,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54c4179e-3cb3-4e44-8d87-2ca10f58bff4")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR06"
 			(at 67.31 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -23715,7 +23943,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR019")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -23733,7 +23961,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "554a1b61-ba2c-4fe5-8249-d400ef74f96d")
-		(property "Reference" "R2"
+		(property "Reference" "R8"
 			(at 49.53 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23830,7 +24058,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "R2")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -23848,7 +24076,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b2d83e1-3138-433a-8127-90c6e2bb59e9")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR030"
 			(at 330.2 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -23908,7 +24136,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR087")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -23926,7 +24154,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5dd73018-f679-453b-9b4d-ea00b003c16c")
-		(property "Reference" "C37"
+		(property "Reference" "C7"
 			(at 379.73 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24023,7 +24251,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C37")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -24040,7 +24268,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "602846c6-e1a8-431a-809c-6075bab1d459")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR039"
 			(at 146.05 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -24100,7 +24328,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR026")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -24118,7 +24346,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "60f1255b-2d7f-46b5-8853-d9696ffadc0a")
-		(property "Reference" "C27"
+		(property "Reference" "C8"
 			(at 325.12 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24215,7 +24443,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C27")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -24233,7 +24461,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "61d412d6-3bc6-4570-a025-de01bd3dc8bb")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR057"
 			(at 290.83 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -24294,7 +24522,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR068")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -24312,7 +24540,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "64d8da30-718e-4d31-a01b-847b176c1433")
-		(property "Reference" "#PWR0108"
+		(property "Reference" "#PWR035"
 			(at 377.19 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -24372,7 +24600,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR0108")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -24390,7 +24618,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "673e6a14-0b67-480d-80df-9b3b3e3f2d75")
-		(property "Reference" "U3"
+		(property "Reference" "U2"
 			(at 326.39 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24491,7 +24719,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "U3")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -24509,7 +24737,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a41281b-fee3-4448-993e-c1f575e9e846")
-		(property "Reference" "#PWR092"
+		(property "Reference" "#PWR033"
 			(at 339.09 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -24569,7 +24797,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR092")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -24587,7 +24815,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b25104d-f35c-4ea3-915a-15ff43a8c94c")
-		(property "Reference" "R8"
+		(property "Reference" "R2"
 			(at 300.99 34.2899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24684,7 +24912,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "R8")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -24820,7 +25048,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d6d960b-42d1-42d5-9a71-167bc6b1f5a9")
-		(property "Reference" "#PWR0120"
+		(property "Reference" "#PWR055"
 			(at 344.17 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -24881,7 +25109,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR0120")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -24899,7 +25127,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6d6f2800-d625-4e5b-b01b-9ed0cf7ce414")
-		(property "Reference" "C13"
+		(property "Reference" "C25"
 			(at 345.44 184.15 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24996,7 +25224,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C13")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -25014,7 +25242,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70a5f187-9609-4244-91a3-274de6f5fc6b")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR068"
 			(at 118.11 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -25075,7 +25303,85 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR050")
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 265.43 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "77793273-2fb7-429a-ab80-18e3fc33c478")
+		(property "Reference" "#PWR045"
+			(at 265.43 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+12V"
+			(at 265.43 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 265.43 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 265.43 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c050da42-3e70-49f9-946d-98526d97e20e")
+		)
+		(instances
+			(project "36V_Inverter_RevA_2026-12-28"
+				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -25093,7 +25399,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7794344d-d07b-444c-8a93-1652f116a9e6")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR074"
 			(at 307.34 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -25154,7 +25460,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR047")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -25171,7 +25477,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7925f142-76c2-45f0-b481-933a8d9f3a74")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR027"
 			(at 119.38 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -25232,7 +25538,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR018")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -25250,7 +25556,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7ca0a523-d10d-4ae2-ad48-4304ca4fe208")
-		(property "Reference" "H6"
+		(property "Reference" "H4"
 			(at 57.15 232.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25308,7 +25614,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "H6")
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -25326,7 +25632,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7d068b02-ef84-4675-81b7-23db71392b2c")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR024"
 			(at 46.99 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -25387,7 +25693,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR011")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -25405,7 +25711,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e44ab53-c813-4d6c-af51-fd2ac243fe71")
-		(property "Reference" "H5"
+		(property "Reference" "H3"
 			(at 57.15 226.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25463,7 +25769,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "H5")
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -25481,7 +25787,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80ea6374-49c9-41eb-8494-cb8262fd55c7")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR020"
 			(at 276.86 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -25542,7 +25848,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR073")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -25560,7 +25866,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83969bd2-57c1-4c96-bf25-dd71561c402d")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR08"
 			(at 331.47 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -25621,7 +25927,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR043")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -25639,7 +25945,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "869f4889-c8ca-41f7-b315-707d91bc16d0")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR071"
 			(at 226.06 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -25700,7 +26006,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR064")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -25718,7 +26024,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88f87df1-e97f-4e6a-b82a-ab9f6e712223")
-		(property "Reference" "U14"
+		(property "Reference" "U7"
 			(at 355.6 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25827,7 +26133,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "U14")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -25964,7 +26270,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a965ec2-c00d-440b-8c6e-305572860860")
-		(property "Reference" "C14"
+		(property "Reference" "C11"
 			(at 237.49 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26061,7 +26367,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C14")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -26201,7 +26507,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ddd0f9b-fac9-4ad3-8a2d-0608f342261d")
-		(property "Reference" "C6"
+		(property "Reference" "C23"
 			(at 26.67 184.15 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26298,7 +26604,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C6")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -26316,7 +26622,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8f76c1aa-e224-4fd1-bccb-c26bbfaf2e9f")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR07"
 			(at 176.53 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -26376,7 +26682,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR039")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -26394,7 +26700,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "909c01a3-bcf8-46ca-b8f9-4351caa64b86")
-		(property "Reference" "U1"
+		(property "Reference" "U4"
 			(at 43.18 55.8799 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26503,7 +26809,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "U1")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -26521,7 +26827,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "915a6816-a812-4145-bfde-117e2a0e0b83")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR031"
 			(at 31.75 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -26581,7 +26887,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR03")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -26599,7 +26905,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "92a208a4-5d98-40d0-8690-93d19fcb08ab")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR014"
 			(at 309.88 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -26660,7 +26966,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR034")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -26678,7 +26984,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "93739fc9-c518-497b-b78d-147566c766aa")
-		(property "Reference" "C10"
+		(property "Reference" "C14"
 			(at 134.62 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26775,7 +27081,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C10")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -26793,7 +27099,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "94429f57-32ac-4d0e-9766-39ab3c638a41")
-		(property "Reference" "C9"
+		(property "Reference" "C13"
 			(at 120.65 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26890,7 +27196,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C9")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -26907,7 +27213,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96e30b2b-86f5-40f0-b05f-a33e0a537f0f")
-		(property "Reference" "U4"
+		(property "Reference" "U6"
 			(at 207.01 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27296,7 +27602,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "U4")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -27314,7 +27620,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97d07230-6945-4636-8bd2-10259f4e3a8a")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR067"
 			(at 71.12 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -27375,7 +27681,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR062")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -27472,7 +27778,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9af12a79-e329-4bd4-b25d-764af24f598f")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR056"
 			(at 232.41 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -27533,7 +27839,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR054")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -27550,7 +27856,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9bcfa5b0-cf9e-4996-bee7-524c8e8763a2")
-		(property "Reference" "C20"
+		(property "Reference" "C22"
 			(at 246.38 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27647,7 +27953,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C20")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -27665,7 +27971,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d683575-13f0-4020-a48f-6390a765e316")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR017"
 			(at 33.02 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -27726,7 +28032,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR06")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -27744,7 +28050,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f47112d-e257-4e98-88fd-02a46ab49351")
-		(property "Reference" "R6"
+		(property "Reference" "R1"
 			(at 290.83 34.2899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27841,7 +28147,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "R6")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -27859,7 +28165,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a3630992-8ade-4ec7-b42f-f989a6cc728b")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR061"
 			(at 40.64 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -27919,7 +28225,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR027")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -27937,7 +28243,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab3ca7ab-3fa2-4f4b-b3fe-31adebed1c75")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR02"
 			(at 193.04 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -27998,7 +28304,86 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR046")
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 266.7 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b08a034c-d3ef-4c01-a701-d79d769181da")
+		(property "Reference" "TP4"
+			(at 269.24 144.0179 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP_GND"
+			(at 269.24 146.5579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 271.78 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 266.7 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca852158-7cda-45c1-ab6b-9dabcbfea045")
+		)
+		(instances
+			(project "36V_Inverter_RevA_2026-12-28"
+				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -28016,7 +28401,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b32ace38-1780-49f7-802e-9faaa68e7a28")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR029"
 			(at 93.98 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -28077,7 +28462,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR08")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -28095,7 +28480,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b42d756f-b2cd-41ab-a228-bd4990307b8c")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR049"
 			(at 176.53 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -28156,7 +28541,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR040")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -28174,8 +28559,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b56513c6-58c2-4e7f-bf9a-20d6b63e9f9b")
-		(property "Reference" "TP1"
-			(at 322.58 175.768 0)
+		(property "Reference" "TP5"
+			(at 322.58 175.7679 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28186,7 +28571,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 322.58 178.308 0)
+			(at 322.58 178.3079 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28235,7 +28620,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "TP1")
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -28253,7 +28638,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b797827b-4ff8-4004-9dbc-9458d8d2971b")
-		(property "Reference" "C21"
+		(property "Reference" "C3"
 			(at 271.78 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28348,7 +28733,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C21")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -28366,7 +28751,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b86ebbd4-5d1a-429d-942e-c8f795a4a54d")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR028"
 			(at 153.67 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -28427,7 +28812,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR031")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -28445,7 +28830,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9661095-28e2-4170-82cb-1d9ccdafcd46")
-		(property "Reference" "C5"
+		(property "Reference" "C12"
 			(at 59.69 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28542,7 +28927,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C5")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -28560,7 +28945,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9b914eb-9cfc-4914-8db7-1520bf6a71c9")
-		(property "Reference" "C35"
+		(property "Reference" "C10"
 			(at 355.6 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28657,7 +29042,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C35")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -28674,7 +29059,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b9bcb667-e41a-41af-8a77-b657bc1013b0")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR046"
 			(at 57.15 127 0)
 			(hide yes)
 			(show_name no)
@@ -28734,7 +29119,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR022")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -28752,7 +29137,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba2d5eb4-7719-46e0-8945-3e3ba6885b71")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR041"
 			(at 50.8 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -28813,7 +29198,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR013")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -28831,7 +29216,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba31d42b-e681-402b-8359-2252b55f9a95")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR022"
 			(at 149.86 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -28891,7 +29276,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR028")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -28909,7 +29294,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bc44c9bf-aad1-4f5e-9c72-fbf633877d45")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR048"
 			(at 290.83 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -28969,7 +29354,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR066")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -28987,7 +29372,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bc65c4d5-a240-4348-89f9-8fb4b9568855")
-		(property "Reference" "U2"
+		(property "Reference" "U1"
 			(at 54.61 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29100,7 +29485,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "U2")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -29118,8 +29503,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be610219-1441-4f4f-aa02-6026b05650c6")
-		(property "Reference" "TP2"
-			(at 358.14 175.768 0)
+		(property "Reference" "TP6"
+			(at 358.14 175.7679 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29130,7 +29515,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 358.14 178.308 0)
+			(at 358.14 178.3079 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29179,7 +29564,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "TP2")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -29197,7 +29582,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be6e1688-f2d0-49da-836b-392bda2bce80")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR021"
 			(at 58.42 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -29258,7 +29643,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR015")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -29276,7 +29661,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c3c6ee41-f30b-4c54-9c52-a9a95ead1a89")
-		(property "Reference" "C18"
+		(property "Reference" "C21"
 			(at 228.6 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29373,7 +29758,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C18")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -29391,7 +29776,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c54dae0c-9156-4801-b649-e34c97629504")
-		(property "Reference" "H4"
+		(property "Reference" "H2"
 			(at 57.15 219.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29449,7 +29834,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "H4")
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -29467,7 +29852,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c61a8028-878a-450e-acb3-7929850c5342")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR050"
 			(at 241.3 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -29527,7 +29912,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR059")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -29545,7 +29930,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6f58c07-c926-4d3f-9894-c68ee3bdf493")
-		(property "Reference" "H3"
+		(property "Reference" "H1"
 			(at 57.15 213.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29603,7 +29988,86 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "H3")
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 269.24 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c97d3951-f888-4d24-b1ea-e3b3295b7dd2")
+		(property "Reference" "TP3"
+			(at 271.78 137.6679 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP_5V"
+			(at 271.78 140.2079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 274.32 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 269.24 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d2a180f-428d-4dee-a43e-9e25b0ec9d55")
+		)
+		(instances
+			(project "36V_Inverter_RevA_2026-12-28"
+				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -29621,7 +30085,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ca02b48e-4a26-4417-b43f-34215d1fbce3")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR05"
 			(at 309.88 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -29681,7 +30145,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR033")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -29778,7 +30242,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc462f63-16f3-4b09-83a3-e4e75a26f730")
-		(property "Reference" "C3"
+		(property "Reference" "C5"
 			(at 99.06 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29873,7 +30337,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C3")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -29891,7 +30355,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d450e958-e85c-4afb-b43f-8ac3a1509fac")
-		(property "Reference" "R7"
+		(property "Reference" "R12"
 			(at 43.18 181.6099 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29988,7 +30452,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "R7")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -30006,7 +30470,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d5f822ea-0daf-4079-88f3-8b43844899b8")
-		(property "Reference" "#PWR096"
+		(property "Reference" "#PWR034"
 			(at 353.06 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -30066,7 +30530,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR096")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -30084,7 +30548,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d611f0c9-018d-42ee-85aa-dda33772ecbc")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR013"
 			(at 33.02 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -30144,7 +30608,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR05")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -30162,7 +30626,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d7cef2ba-1522-435a-b8ba-f8493b0f9f24")
-		(property "Reference" "C19"
+		(property "Reference" "C18"
 			(at 180.34 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30259,7 +30723,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C19")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -30276,7 +30740,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d9bee1c1-9ef0-4d4e-b664-b1add93f30a6")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR076"
 			(at 24.13 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -30336,7 +30800,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR023")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -30354,7 +30818,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da2e573d-13ab-4f68-9e47-ff257d3e94ab")
-		(property "Reference" "C11"
+		(property "Reference" "C15"
 			(at 146.05 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30451,7 +30915,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C11")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -30469,7 +30933,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc42dd7e-d529-49ae-9a80-30abcb439ae0")
-		(property "Reference" "R9"
+		(property "Reference" "R10"
 			(at 309.88 171.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30566,7 +31030,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "R9")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -30584,7 +31048,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dfdb5a92-f9d5-4de8-9225-74773652f512")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR032"
 			(at 322.58 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -30644,7 +31108,86 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR082")
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 266.7 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e36c44f8-b689-4a7f-8108-37a849523085")
+		(property "Reference" "#PWR059"
+			(at 266.7 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 266.7 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 266.7 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 266.7 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0294851a-8842-4dc9-9c81-cb2aef1049b3")
+		)
+		(instances
+			(project "36V_Inverter_RevA_2026-12-28"
+				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -30662,7 +31205,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e3fe6e4e-3f47-4103-ae07-91a11405b83e")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR012"
 			(at 392.43 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -30723,7 +31266,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR061")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -30741,7 +31284,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4595b47-1cd1-4ea7-94f3-4af7f9929771")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR09"
 			(at 384.81 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -30801,7 +31344,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR057")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -30819,7 +31362,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e5e099b0-69b9-4968-b52f-5de04b34663f")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR04"
 			(at 298.45 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -30879,7 +31422,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR029")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -30897,7 +31440,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e66766f3-c759-40f8-b1b8-195afd6d6500")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR054"
 			(at 288.29 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -30958,7 +31501,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR065")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -31114,6 +31657,28 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C17909"
+			(at 71.12 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1206W4F1200T5E"
+			(at 71.12 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3f71dfa1-bda7-46d0-9608-6250513fe5f6")
 		)
@@ -31141,7 +31706,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eb5b8bc9-10f3-4188-bbed-6a7bb8d67636")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR037"
 			(at 93.98 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -31202,7 +31767,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR09")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -31220,7 +31785,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ec527e93-8177-4cbc-bf74-f374e2db5fcf")
-		(property "Reference" "R18"
+		(property "Reference" "R7"
 			(at 355.6 92.7099 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31317,7 +31882,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "R18")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -31334,7 +31899,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "edaac60b-2231-4a3e-9861-ee3a9cc056f2")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR038"
 			(at 152.4 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -31395,7 +31960,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR030")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -31413,7 +31978,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f18effff-73f4-4075-84dc-d8310c63cef5")
-		(property "Reference" "U8"
+		(property "Reference" "U5"
 			(at 365.76 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31526,7 +32091,85 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "U8")
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 265.43 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f23dc5ac-bc2e-4f0e-b699-4e6194de1707")
+		(property "Reference" "#PWR051"
+			(at 265.43 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 265.43 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 265.43 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 265.43 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "84cc4041-f095-4762-bd09-afa8c38cf241")
+		)
+		(instances
+			(project "36V_Inverter_RevA_2026-12-28"
+				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -31543,7 +32186,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f24d25b1-d11d-45db-a4ec-8464d94d642c")
-		(property "Reference" "U5"
+		(property "Reference" "U3"
 			(at 366.522 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31656,7 +32299,85 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "U5")
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 265.43 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f5d029a8-b990-4af3-9220-f2b6bf507c80")
+		(property "Reference" "#PWR047"
+			(at 265.43 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 270.51 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 265.43 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 265.43 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5eef7f34-f28c-4d3f-a931-7c3a8ef761ed")
+		)
+		(instances
+			(project "36V_Inverter_RevA_2026-12-28"
+				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -31673,7 +32394,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6b54501-e8c6-4d34-8b3c-ceb19143b475")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR026"
 			(at 353.06 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -31734,7 +32455,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR095")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -31752,7 +32473,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f7656db0-9863-4806-952f-e5b39587c19c")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR011"
 			(at 335.28 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -31812,7 +32533,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR044")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -31830,7 +32551,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8dc4588-c08c-4245-8fa9-dbb2f376fcf5")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR064"
 			(at 243.84 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -31890,7 +32611,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR071")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -31908,7 +32629,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fb20893f-2ecf-4500-a7ab-5dc1c7690872")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR015"
 			(at 353.06 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -31969,7 +32690,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR051")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -31987,7 +32708,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc9df6dc-4fe7-4635-bd09-3176bd5f8496")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR052"
 			(at 290.83 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -32048,7 +32769,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR067")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -32066,7 +32787,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fcb81fb5-b432-4445-a6e0-1dfc2e8a3f11")
-		(property "Reference" "#PWR0110"
+		(property "Reference" "#PWR023"
 			(at 378.46 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -32126,7 +32847,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "#PWR0110")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -32144,7 +32865,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff7ef887-44e7-4114-a53b-7e7e8b58a52e")
-		(property "Reference" "C2"
+		(property "Reference" "C4"
 			(at 99.06 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32239,7 +32960,7 @@
 		(instances
 			(project "36V_Inverter_RevA_2026-12-28"
 				(path "/3ffe09ec-6501-4ef3-857b-a9d24f364251"
-					(reference "C2")
+					(reference "C4")
 					(unit 1)
 				)
 			)

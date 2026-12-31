@@ -1,5 +1,5 @@
 (version 1)
 # 36 V battery and motor copper: keep zones 0.75 mm from other nets
 (rule "High voltage zones"
-	(condition "A.Type == 'Zone' && (A.NetName == 'VM' || A.NetName == 'U' || A.NetName == 'V' || A.NetName == 'W' || A.NetName == 'Net-(J2-Pin_2)' || A.NetName == 'Net-(U12-D)')")
+	(condition "A.Type == 'Zone' && (A.NetName == 'VM' || A.NetName == 'U' || A.NetName == 'V' || A.NetName == 'W' || A.NetName == 'Net-(J1-Pin_2)' || A.NetName == 'Net-(U15-D)')")
 	(constraint clearance (min 0.75mm)))
