@@ -5,7 +5,8 @@
 	(uuid "d3039ad9-23a5-457c-b14d-5aad8c543637")
 	(paper "A3")
 	(title_block
-		(date "2026-12-29")
+		(title "ICARUS 36V BLDC Motor Controller")
+		(date "2027-01-01")
 		(rev "A")
 	)
 	(lib_symbols

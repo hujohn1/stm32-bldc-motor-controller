@@ -5,7 +5,8 @@
 	(uuid "3ffe09ec-6501-4ef3-857b-a9d24f364251")
 	(paper "A3")
 	(title_block
-		(date "2026-12-29")
+		(title "ICARUS 36V BLDC Motor Controller")
+		(date "2027-01-01")
 		(rev "A")
 	)
 	(lib_symbols
@@ -17295,7 +17296,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 142.24) (xy 269.24 142.24)
+			(xy 265.43 144.78) (xy 269.24 144.78)
 		)
 		(stroke
 			(width 0)
@@ -17505,7 +17506,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 138.43) (xy 265.43 142.24)
+			(xy 265.43 142.24) (xy 265.43 144.78)
 		)
 		(stroke
 			(width 0)
@@ -17855,7 +17856,7 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 148.59) (xy 266.7 151.13)
+			(xy 251.46 148.59) (xy 251.46 151.13)
 		)
 		(stroke
 			(width 0)
@@ -18755,7 +18756,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 129.54) (xy 265.43 133.35)
+			(xy 265.43 132.08) (xy 265.43 134.62)
 		)
 		(stroke
 			(width 0)
@@ -18865,7 +18866,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 133.35) (xy 269.24 133.35)
+			(xy 265.43 134.62) (xy 269.24 134.62)
 		)
 		(stroke
 			(width 0)
@@ -23176,7 +23177,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 269.24 133.35 0)
+		(at 269.24 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23187,7 +23188,7 @@
 		(fields_autoplaced yes)
 		(uuid "465ba0cc-7e86-4075-b64e-95659695d13f")
 		(property "Reference" "TP2"
-			(at 271.78 128.7779 0)
+			(at 271.78 130.0479 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23198,7 +23199,7 @@
 			)
 		)
 		(property "Value" "TP_3V3"
-			(at 271.78 131.3179 0)
+			(at 271.78 132.5879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23209,7 +23210,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 274.32 133.35 0)
+			(at 274.32 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23220,7 +23221,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 274.32 133.35 0)
+			(at 274.32 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23231,7 +23232,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 269.24 133.35 0)
+			(at 269.24 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28312,7 +28313,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 266.7 148.59 0)
+		(at 251.46 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28323,7 +28324,7 @@
 		(fields_autoplaced yes)
 		(uuid "b08a034c-d3ef-4c01-a701-d79d769181da")
 		(property "Reference" "TP4"
-			(at 269.24 144.0179 0)
+			(at 254 144.0179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28334,7 +28335,7 @@
 			)
 		)
 		(property "Value" "TP_GND"
-			(at 269.24 146.5579 0)
+			(at 254 146.5579 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28345,7 +28346,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 271.78 148.59 0)
+			(at 256.54 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28356,7 +28357,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.78 148.59 0)
+			(at 256.54 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28367,7 +28368,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 266.7 148.59 0)
+			(at 251.46 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29996,7 +29997,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 269.24 142.24 0)
+		(at 269.24 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -30007,17 +30008,6 @@
 		(fields_autoplaced yes)
 		(uuid "c97d3951-f888-4d24-b1ea-e3b3295b7dd2")
 		(property "Reference" "TP3"
-			(at 271.78 137.6679 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_5V"
 			(at 271.78 140.2079 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30028,8 +30018,19 @@
 				(justify left)
 			)
 		)
+		(property "Value" "TP_5V"
+			(at 271.78 142.7479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 274.32 142.24 0)
+			(at 274.32 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30040,7 +30041,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 274.32 142.24 0)
+			(at 274.32 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30051,7 +30052,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 269.24 142.24 0)
+			(at 269.24 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31116,7 +31117,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 266.7 151.13 0)
+		(at 251.46 151.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31127,7 +31128,7 @@
 		(fields_autoplaced yes)
 		(uuid "e36c44f8-b689-4a7f-8108-37a849523085")
 		(property "Reference" "#PWR059"
-			(at 266.7 157.48 0)
+			(at 251.46 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31138,7 +31139,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 266.7 156.21 0)
+			(at 251.46 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31149,7 +31150,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 266.7 151.13 0)
+			(at 251.46 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31160,7 +31161,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 266.7 151.13 0)
+			(at 251.46 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31171,7 +31172,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 266.7 151.13 0)
+			(at 251.46 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32099,7 +32100,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 265.43 138.43 0)
+		(at 265.43 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32110,7 +32111,7 @@
 		(fields_autoplaced yes)
 		(uuid "f23dc5ac-bc2e-4f0e-b699-4e6194de1707")
 		(property "Reference" "#PWR051"
-			(at 265.43 142.24 0)
+			(at 265.43 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32121,7 +32122,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 265.43 133.35 0)
+			(at 265.43 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32131,7 +32132,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 138.43 0)
+			(at 265.43 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32142,7 +32143,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 138.43 0)
+			(at 265.43 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32153,7 +32154,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 265.43 138.43 0)
+			(at 265.43 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32307,7 +32308,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 265.43 129.54 0)
+		(at 265.43 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32318,7 +32319,7 @@
 		(fields_autoplaced yes)
 		(uuid "f5d029a8-b990-4af3-9220-f2b6bf507c80")
 		(property "Reference" "#PWR047"
-			(at 265.43 133.35 0)
+			(at 265.43 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32329,7 +32330,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 270.51 128.27 0)
+			(at 265.43 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32339,7 +32340,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 129.54 0)
+			(at 265.43 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32350,7 +32351,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 129.54 0)
+			(at 265.43 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32361,7 +32362,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 265.43 129.54 0)
+			(at 265.43 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33039,7 +33040,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "untitled.kicad_sch"
+		(property "Sheetfile" "gate_drivers.kicad_sch"
 			(at 287.02 224.79 0)
 			(show_name no)
 			(do_not_autoplace no)
