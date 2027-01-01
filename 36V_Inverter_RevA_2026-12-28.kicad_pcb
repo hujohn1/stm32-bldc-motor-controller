@@ -8318,7 +8318,7 @@
 			(uuid "69a0eeac-cb48-4a5c-9b0a-59f455b7ed98")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/johnh/Documents/Kicad/easyeda2kicad/easyeda2kicad.3dshapes/HDR-SMD_10P-P1.27-V-M-R2-C5-LS5.5_1.wrl"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/HDR-SMD_10P-P1.27-V-M-R2-C5-LS5.5_1.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10323,9 +10323,9 @@
 			(uuid "9a624b6d-1ece-46ea-bee5-d32ec4e35fe8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT30UPB-M_1x02_P5.0mm_Vertical.step"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/CONN-TH_XT30UPB-M.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 2.5 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -17343,7 +17343,7 @@
 			(uuid "21dddae3-cdfe-43f6-88e1-efb5cca482b4")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/johnh/Documents/Kicad/easyeda2kicad/easyeda2kicad.3dshapes/CONN-SMD_GH1.25-WS-4P.wrl"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/CONN-SMD_GH1.25-WS-4P.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23508,7 +23508,7 @@
 			(uuid "b78eb418-c273-4363-b424-8b4bd5f87673")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/johnh/Documents/Kicad/easyeda2kicad/easyeda2kicad.3dshapes/SMC_L6.9-W5.9-LS8.0-RD.wrl"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/SMC_L6.9-W5.9-LS8.0-RD.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32339,7 +32339,7 @@
 			(uuid "afa77d80-56ae-41f5-bad7-668438a9571b")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/johnh/Documents/Kicad/easyeda2kicad/easyeda2kicad.3dshapes/SOIC-8_L4.9-W3.9-H1.7-LS6.0-P1.27.wrl"
+		(model "${EASYEDA2KICAD}/easyeda2kicad.3dshapes/SOIC-8_L4.9-W3.9-H1.7-LS6.0-P1.27.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
